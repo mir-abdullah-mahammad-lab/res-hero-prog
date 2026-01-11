@@ -1,0 +1,35 @@
+
+.container{
+   display: flex;
+   gap:30px;
+}
+.box{
+    background-color: teal;
+    border-radius: 10px;
+    padding: 20px;
+    color: white;
+
+}
+.items{
+    width:100px;
+    padding: 10px;
+    background-color: tomato;
+}
+.box-container{
+    display: flex;
+    gap:30px;
+    flex-wrap: wrap;
+}
+
+@media screen and (max-width:576px){
+.container{
+    background-color: aqua;
+    flex-direction: column;
+}
+
+.items{
+    width: 100%;    
+}
+
+   
+}
